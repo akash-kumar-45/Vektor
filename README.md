@@ -37,7 +37,7 @@
 | Resource | Link |
 | :-- | :-- |
 | 🎬 **Working Demo Video (Google Drive)** | [Watch Demo Video](https://drive.google.com/file/d/1gyF2P-qTkmVohDX7IdTeC3FAjYsoosRF/view?usp=sharing) |
-| 🌐 **Live Deployment (Vercel)** | [Launch Vektor](PASTE_YOUR_VERCEL_URL_HERE) |
+| 🌐 **Live Deployment (Vercel)** | [Launch Vektor](https://vektor-omega-nine.vercel.app/) |
 | 📄 **Software Requirements Specification** | [`documentation/SRS.md`](documentation/SRS.md) |
 
 ---
